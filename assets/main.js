@@ -81,7 +81,7 @@
           ${d.note ? `<div class="small muted">${esc(d.note)}</div>` : ""}
           ${d.sha256 ? `<div class="sha small muted">SHA-256 <code>${esc(d.sha256)}</code></div>` : ""}
         </div>
-        ${!base
+        ${!base || d.soon
           ? `<span class="btn off">Coming soon</span>`
           : ready
             ? `<a class="btn" href="${esc(base + "/" + encodeURIComponent(d.file))}">Download</a>`

@@ -2,7 +2,7 @@
 
 Project page for the SPAICE 2026 paper: **https://lukaswoyke.github.io/astropie53/**
 
-Paper: [arXiv:2611.20207](https://arxiv.org/abs/2611.20207)
+Paper: [SPAICE 2026](https://space-robots.org/papers/paper/2611.20207) · [Zenodo](https://zenodo.org/records/24024712) (DOI [10.5281/zenodo.24024712](https://doi.org/10.5281/zenodo.24024712)) · [arXiv:2611.20207](https://arxiv.org/abs/2611.20207)
 
 ```bibtex
 @inproceedings{kaes2026astropie53,
@@ -15,6 +15,7 @@ Paper: [arXiv:2611.20207](https://arxiv.org/abs/2611.20207)
   address       = {Noordwijk, The Netherlands},
   publisher     = {European Space Agency},
   year          = {2026},
+  doi           = {10.5281/zenodo.24024712},
   eprint        = {2611.20207},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV}
